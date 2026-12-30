@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">
- fakecrime.bio
+ fakecrime
 </h1>
 
 <p align="center">
