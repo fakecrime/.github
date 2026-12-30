@@ -14,7 +14,7 @@ Fakecrime is your modern platform for free, customizable bio pages, combined wit
 
 ### ✨ Features
 
-- **Bio Page:** one URL for everything about you, at `fakecrime.bio/your-name`
+- **Bio Page:** one URL for everything about you, at `fakecrime.bio/you`
 - **100+ Social Platforms:** gather every profile you have in one place
 - **Your Own Style:** colors, fonts, cursors, effects, images, GIFs and videos
 - **Music:** share your favorite tunes or your own songs
