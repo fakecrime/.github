@@ -14,12 +14,12 @@ Fakecrime is your modern platform for free, customizable bio pages, combined wit
 
 ### ✨ Features
 
-- **Bio Page:** one URL for everything about you, at `fakecrime.bio/you`
-- **100+ Social Platforms:** gather every profile you have in one place
-- **Your Own Style:** colors, fonts, cursors, effects, images, GIFs and videos
-- **Music:** share your favorite tunes or your own songs
-- **Discord Presence:** show your status and what you are up to, live
-- **Image Host:** upload and share files with ShareX
+- **Colors, Fonts and Cursors:** Pick accent colors, fonts and cursors to give your bio a look that is yours.
+- **Music:** Share your favorite tunes or your own songs and bring your bio to life.
+- **Markdown:** Style your texts with bold, colors, glows and more, using an easy syntax.
+- **100+ Social Platforms:** Gather every profile you have in one place, so visitors find all of you.
+- **Images, GIFs and Videos:** Use images, GIFs or videos as your avatar, banner and background.
+- **Discord Presence:** Show your Discord status and what you are up to, live on your bio.
 
 ### 💥 Services
 
